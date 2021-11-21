@@ -1,7 +1,5 @@
-You'll need to set up your Twitter API credentials and user tokens using [repository secrets](https://docs.github.com/en/actions/security-guides/encrypted-secrets), on the same repository
-you set up your action workflow. The GitHub token is optional, only required if you want to use one of the covers that showcase GitHub Sponsors.
+In this page you'll find a step-by-step guide on how to set up Dynacover to run with GitHub actions. Before getting started, make sure you have the following information available:
 
-**Secrets**
 - `DYNA_TWITTER_KEY`: your Twitter application consumer key or App Key.
 - `DYNA_TWITTER_SECRET`: your Twitter application consumer secret or App Secret.
 - `DYNA_TWITTER_TOKEN`: your personal user token.
@@ -10,8 +8,25 @@ you set up your action workflow. The GitHub token is optional, only required if 
 
 For more information, check [this tutorial](https://dev.to/erikaheidi/how-to-dynamically-update-twitter-cover-image-to-show-latest-followers-using-php-gd-and-twitteroauth-62n).
 
+### Step 1: Create an empty GitHub repository
 
-## Example usage
+![Creating a new repository on GitHub](https://erikaheidi.ams3.digitaloceanspaces.com/dynacover/create_repo.gif)
+
+
+### Step 2: Set up required repository secrets
+
+![Accessing repository secrets](https://erikaheidi.ams3.digitaloceanspaces.com/dynacover/access_secrets.gif)
+
+- `DYNA_TWITTER_KEY`: your Twitter application consumer key or App Key.
+- `DYNA_TWITTER_SECRET`: your Twitter application consumer secret or App Secret.
+- `DYNA_TWITTER_TOKEN`: your personal user token.
+- `DYNA_TWITTER_TOKEN_SECRET`: your personal user token secret.
+- `DYNA_GITHUB_TOKEN` (optional): your GitHub personal token (for pulling GitHub Sponsors).
+
+![Add repository secret](https://erikaheidi.ams3.digitaloceanspaces.com/dynacover/add_secret.gif)
+
+## Step 3: Set up a Dynacover workflow
+![Create a new workflow](https://erikaheidi.ams3.digitaloceanspaces.com/dynacover/create_a_workflow.gif)
 
 The following example will set up a workflow to run once every hour. 
 
@@ -41,3 +56,13 @@ jobs:
           DYNA_TWITTER_TOKEN_SECRET: ${{ secrets.TW_USER_TOKEN_SECRET }}
           DYNA_GITHUB_TOKEN: ${{ secrets.DYNA_GITHUB_TOKEN }}
 ```
+
+![Commit Dynacover workflow to your repository](https://erikaheidi.ams3.digitaloceanspaces.com/dynacover/commit_workflow.gif)
+
+### Step 4: Test the Workflow
+
+Access the `Actions` tab of the repository where you've set up this workflow, select the Dynacover workflow on the left menu, and then click on the `Run workflow` button on the right.
+
+![Run action manually](https://erikaheidi.ams3.digitaloceanspaces.com/dynacover/run_action.png)
+
+Once the the action has finished running, check your Twitter profile to see if the header image was updated successfully.
