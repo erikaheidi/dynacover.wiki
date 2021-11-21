@@ -76,7 +76,7 @@ jobs:
 Once you're finished you can commit the file to the repository, and the workflow will be enabled.
 ![Commit Dynacover workflow to your repository](https://erikaheidi.ams3.digitaloceanspaces.com/dynacover/commit_workflow.gif)
 
-### Step 4: Test the Workflow
+## Step 4: Test the Workflow
 
 Access the `Actions` tab of the repository where you've set up this workflow, select the Dynacover workflow on the left menu, and then click on the `Run workflow` button on the right to manually trigger the action.
 
