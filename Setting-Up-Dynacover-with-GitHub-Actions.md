@@ -9,7 +9,7 @@ In this page you'll find a step-by-step guide on how to set up Dynacover to run 
 
 For more information, check [this tutorial](https://dev.to/erikaheidi/how-to-dynamically-update-twitter-cover-image-to-show-latest-followers-using-php-gd-and-twitteroauth-62n).
 
-### Step 1: Create an empty GitHub repository
+## Step 1: Create an empty GitHub repository
 
 Start by creating a new empty GitHub repository, where you're going to set up the Dynacover workflow. Later on, you will be able to customize your header by committing a custom template / images to this repository.
 
@@ -19,7 +19,7 @@ To speed things up, mark the checkbox to include a README file, that way a `main
 
 ![Add a readme to the new repository](https://erikaheidi.ams3.digitaloceanspaces.com/dynacover/create_repob.gif)
 
-### Step 2: Set up required repository secrets
+## Step 2: Set up required repository secrets
 
 Next, you'll need to set up your API keys. Go to **Settings** -> **Secrets**:
 ![Accessing repository secrets](https://erikaheidi.ams3.digitaloceanspaces.com/dynacover/access_secrets.gif)
