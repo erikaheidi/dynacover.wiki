@@ -129,6 +129,26 @@ jobs:
 
 ```
 
+### If you are running Dynacover with Docker
+To customize your header with your own JSON template file and PNG images, you'll need to build a local Docker image with your changes. You don't need to have PHP installed locally. You need only Docker for that.
+
+Start by cloning this repository to your local development machine:
+
+```bash
+git clone https://github.com/erikaheidi/dynacover.git
+```
+
+The Dockerfile included within the application will copy the files in the current directory into the image. When you are finished with any changes you made to customize your banner, you can run:
+
+```bash
+docker build . -t myuser/dynacover
+```
+
+Then, you can run dynacover using your custom image with:
+
+```bash
+docker container run --env-file .dynacover --rm -v $(pwd) myuser/dynacover php dynacover cover update
+```
 
 ### If you are using a self-hosted Dynacover setup with Linux and Cron
 
